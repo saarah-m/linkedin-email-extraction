@@ -1,6 +1,6 @@
 # LinkedIn Email Scraper with Hunter.io API
 
-Aims to acesse emails from LinkedIn that were missed in the intial fetch. 
+Aims to access emails from LinkedIn that were missed in the intial fetch. 
 
 ## Usage
 
